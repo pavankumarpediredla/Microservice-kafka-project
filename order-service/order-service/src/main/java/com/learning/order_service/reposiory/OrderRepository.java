@@ -1,6 +1,6 @@
 package com.learning.order_service.reposiory;
 
-import com.learning.order_service.model.Order;
+import com.learning.order_service.entity.Order;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

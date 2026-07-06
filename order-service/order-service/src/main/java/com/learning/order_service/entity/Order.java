@@ -1,10 +1,9 @@
-package com.learning.order_service.model;
+package com.learning.order_service.entity;
 
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
-import org.springframework.boot.autoconfigure.domain.EntityScan;
 
 @Data
 @NoArgsConstructor

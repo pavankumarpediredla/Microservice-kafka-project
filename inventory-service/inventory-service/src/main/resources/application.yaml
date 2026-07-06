@@ -2,6 +2,17 @@ spring:
   application:
     name: inventory-service
 
+  datasource:
+    url: jdbc:mysql://localhost:3307/microservices
+    username: spring
+    password: spring
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+
   kafka:
     bootstrap-servers: localhost:9092
 
